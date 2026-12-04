@@ -1,0 +1,110 @@
+{
+ "id": "w349",
+ "repo": "soejimataneomishokan-watanabekunitakeate",
+ "repository": "https://github.com/boku-kai/soejimataneomishokan-watanabekunitakeate",
+ "title": "副島種臣書簡 渡辺国武宛",
+ "writer": "副島種臣",
+ "script": "行書・草書",
+ "era": "明治",
+ "country": "日本",
+ "license": {
+  "images": "CC0 1.0",
+  "url": "https://creativecommons.org/publicdomain/zero/1.0/deed.ja",
+  "text": "CC0 1.0 (README・JSON)"
+ },
+ "images": [],
+ "books": [
+  {
+   "dir": "ndl/11609835",
+   "title": "副島種臣書簡 渡辺国武宛",
+   "year": null,
+   "source": "https://dl.ndl.go.jp/pid/11609835",
+   "iiif": "https://dl.ndl.go.jp/api/iiif/11609835/manifest.json",
+   "license": "保護期間満了 (国立国会図書館デジタルコレクション、インターネット公開)",
+   "credit": "国立国会図書館",
+   "frames": [
+    {
+     "file": "ndl/11609835/images/001.jpg",
+     "thumb": "ndl/11609835/thumbs/001.jpg",
+     "frame": 1,
+     "original": "https://dl.ndl.go.jp/api/iiif/11609835/R0000001",
+     "width": 9496,
+     "height": 4032,
+     "rect": [
+      3972,
+      63,
+      1250,
+      3339
+     ]
+    },
+    {
+     "file": "ndl/11609835/images/002.jpg",
+     "thumb": "ndl/11609835/thumbs/002.jpg",
+     "frame": 2,
+     "original": "https://dl.ndl.go.jp/api/iiif/11609835/R0000002",
+     "width": 9496,
+     "height": 4032,
+     "rect": [
+      3972,
+      47,
+      1250,
+      3355
+     ]
+    },
+    {
+     "file": "ndl/11609835/images/004.jpg",
+     "thumb": "ndl/11609835/thumbs/004.jpg",
+     "frame": 4,
+     "original": "https://dl.ndl.go.jp/api/iiif/11609835/R0000004",
+     "width": 9496,
+     "height": 4032,
+     "rect": [
+      0,
+      150,
+      9200,
+      3050
+     ]
+    },
+    {
+     "file": "ndl/11609835/images/005.jpg",
+     "thumb": "ndl/11609835/thumbs/005.jpg",
+     "frame": 5,
+     "original": "https://dl.ndl.go.jp/api/iiif/11609835/R0000005",
+     "width": 9496,
+     "height": 4032,
+     "rect": [
+      330,
+      280,
+      9166,
+      2900
+     ]
+    }
+   ]
+  },
+  {
+   "dir": "ndl/11609836",
+   "title": "副島種臣書簡 渡辺国武宛",
+   "year": null,
+   "source": "https://dl.ndl.go.jp/pid/11609836",
+   "iiif": "https://dl.ndl.go.jp/api/iiif/11609836/manifest.json",
+   "license": "保護期間満了 (国立国会図書館デジタルコレクション、インターネット公開)",
+   "credit": "国立国会図書館",
+   "frames": [
+    {
+     "file": "ndl/11609836/images/001.jpg",
+     "thumb": "ndl/11609836/thumbs/001.jpg",
+     "frame": 1,
+     "original": "https://dl.ndl.go.jp/api/iiif/11609836/R0000001",
+     "width": 6661,
+     "height": 5410,
+     "rect": [
+      880,
+      980,
+      4950,
+      3620
+     ]
+    }
+   ]
+  }
+ ]
+}
